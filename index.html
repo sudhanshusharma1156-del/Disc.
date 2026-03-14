@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Discourse Master</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div id="app">
+
+<!-- HOME -->
+<section id="home" class="tab active">
+
+<h1>Discourse Master</h1>
+
+<div class="stats-grid">
+
+<div class="card">
+<h3>Total Attempts</h3>
+<p id="attempts">0</p>
+</div>
+
+<div class="card">
+<h3>Questions Solved</h3>
+<p id="solved">0</p>
+</div>
+
+<div class="card">
+<h3>Total Mistakes</h3>
+<p id="mistakes">0</p>
+</div>
+
+<div class="card">
+<h3>Accuracy</h3>
+<p id="accuracy">0%</p>
+</div>
+
+<div class="card">
+<h3>XP</h3>
+<p id="xp">0</p>
+</div>
+
+<div class="card">
+<h3>Level</h3>
+<p id="level">1</p>
+</div>
+
+</div>
+
+<div class="card">
+<h3>Weakest Markers</h3>
+<ul id="weakMarkers"></ul>
+</div>
+
+</section>
+
+
+<!-- PRACTICE -->
+<section id="practice" class="tab">
+
+<h2>Practice Sets</h2>
+
+<div id="setGrid" class="set-grid"></div>
+
+</section>
+
+
+<!-- QUIZ -->
+<section id="quiz" class="tab">
+
+<div class="quiz-header">
+
+<span id="questionCounter"></span>
+<span id="timer">05:00</span>
+
+</div>
+
+<h3 id="questionText"></h3>
+
+<div id="options"></div>
+
+</section>
+
+
+<!-- RESULT -->
+<section id="result" class="tab">
+
+<h2>Quiz Result</h2>
+
+<p id="scoreText"></p>
+<p id="accuracyText"></p>
+
+<div id="review"></div>
+
+</section>
+
+
+<!-- STATS -->
+<section id="stats" class="tab">
+
+<h2>Statistics</h2>
+
+<div class="stats-grid">
+
+<div class="card">
+<h3>Total Attempts</h3>
+<p id="stat_attempts">0</p>
+</div>
+
+<div class="card">
+<h3>Questions Solved</h3>
+<p id="stat_solved">0</p>
+</div>
+
+<div class="card">
+<h3>Total Mistakes</h3>
+<p id="stat_mistakes">0</p>
+</div>
+
+<div class="card">
+<h3>Accuracy</h3>
+<p id="stat_accuracy">0%</p>
+</div>
+
+<div class="card">
+<h3>Total XP</h3>
+<p id="stat_xp">0</p>
+</div>
+
+<div class="card">
+<h3>Level</h3>
+<p id="stat_level">1</p>
+</div>
+
+</div>
+
+<button class="reset-btn" onclick="resetProgress()">
+Reset Progress
+</button>
+
+</section>
+
+</div>
+
+
+<!-- BOTTOM NAVIGATION -->
+<nav class="bottom-nav">
+
+<button onclick="switchTab('home')">🏠 Home</button>
+<button onclick="switchTab('practice')">📚 Practice</button>
+<button onclick="switchTab('stats')">📊 Stats</button>
+
+</nav>
+
+<script src="script.js"></script>
+
+</body>
+</html>
